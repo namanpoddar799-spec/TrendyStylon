@@ -1,0 +1,138 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trendy Stylon - Men's Fashion</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #f8f8f8;
+      color: #333;
+    }
+    header {
+      background: #111;
+      color: #fff;
+      padding: 15px 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    header img {
+      height: 60px;
+    }
+    header nav a {
+      color: #fff;
+      margin-left: 20px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .hero {
+      background: url('https://img.freepik.com/free-photo/young-handsome-man-posing-streetwear-fashion_23-2149149814.jpg') no-repeat center/cover;
+      height: 60vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: #fff;
+      text-shadow: 2px 2px 5px #000;
+      flex-direction: column;
+    }
+    .hero h1 {
+      font-size: 48px;
+      margin: 0;
+    }
+    .hero p {
+      font-size: 20px;
+    }
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      padding: 40px;
+    }
+    .product {
+      background: #fff;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      padding: 15px;
+      text-align: center;
+    }
+    .product img {
+      max-width: 100%;
+      border-radius: 10px;
+    }
+    .product h3 {
+      margin: 10px 0;
+    }
+    .price {
+      font-size: 18px;
+      color: #e63946;
+      margin-bottom: 10px;
+    }
+    .product a {
+      display: inline-block;
+      background: #111;
+      color: #fff;
+      padding: 10px 20px;
+      border-radius: 5px;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+    .product a:hover {
+      background: #e63946;
+    }
+    footer {
+      background: #111;
+      color: #fff;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+    footer a {
+      color: #e63946;
+      text-decoration: none;
+      margin: 0 10px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">
+      <img src="https://i.ibb.co/GFcV0Lp/trendy-stylon-logo.png" alt="Trendy Stylon Logo">
+    </div>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#shop">Shop</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>  <section class="hero">
+    <h1>Trendy Stylon</h1>
+    <p>Men's & Boys Fashion | Watches | Shoes | Clothes</p>
+  </section>  <section id="shop" class="products">
+    <div class="product">
+      <img src="https://i.ibb.co/7vD7wz1/tshirt.jpg" alt="Oversized T-shirt">
+      <h3>Oversized Printed T-Shirt</h3>
+      <p class="price">₹499 <del>₹1499</del></p>
+      <a href="https://www.flipkart.com" target="_blank">Buy Now</a>
+    </div>
+    <div class="product">
+      <img src="https://i.ibb.co/xYHShqK/watch.jpg" alt="Stylish Watch">
+      <h3>Stylish Leather Strap Watch</h3>
+      <p class="price">₹1199 <del>₹2499</del></p>
+      <a href="https://www.amazon.in" target="_blank">Buy Now</a>
+    </div>
+    <div class="product">
+      <img src="https://i.ibb.co/9ZKdVZ7/shoes.jpg" alt="Sneakers">
+      <h3>Trendy Sneakers</h3>
+      <p class="price">₹1499 <del>₹3499</del></p>
+      <a href="https://www.meesho.com" target="_blank">Buy Now</a>
+    </div>
+  </section>  <footer id="contact">
+    <p>© 2025 Trendy Stylon | All Rights Reserved</p>
+    <p>
+      <a href="https://wa.me/91XXXXXXXXXX">WhatsApp</a> |
+      <a href="https://instagram.com">Instagram</a>
+    </p>
+  </footer>
+</body>
+  </html>
